@@ -1,0 +1,101 @@
+Política de Privacidad – VNX RAXANARO
+
+Última actualización: 11 de diciembre de 2026
+
+1. Introducción
+
+VNX RAXANARO es un bot de Discord diseñado para proporcionar herramientas de seguridad, protección y moderación a los servidores que lo utilizan.
+
+Esta Política de Privacidad explica qué información puede recopilarse, cómo se utiliza y cómo se protege.
+
+2. Información que podemos recopilar
+
+Para ofrecer sus funciones, VNX RAXANARO puede almacenar los siguientes datos:
+
+- ID de usuarios de Discord.
+- ID de servidores de Discord.
+- ID de moderadores que ejecutan sanciones.
+- Configuraciones de seguridad de cada servidor.
+- Registros de sanciones y expedientes.
+- Motivos de moderación.
+- Registros relacionados con la lista negra global.
+- Fechas y horas de determinadas acciones.
+
+El bot también puede procesar mensajes para detectar spam y enlaces no permitidos.
+
+3. Finalidad del tratamiento
+
+La información se utiliza exclusivamente para:
+
+- Detectar actividades de spam.
+- Identificar posibles ataques Anti-Raid.
+- Aplicar las funciones Anti-Link.
+- Gestionar herramientas de moderación.
+- Mantener registros de sanciones.
+- Gestionar las autorizaciones de GlobalBan.
+- Mejorar la seguridad y el funcionamiento del bot.
+
+4. Almacenamiento y conservación
+
+Los datos necesarios para el funcionamiento del bot pueden almacenarse en bases de datos SQLite.
+
+Los registros se conservarán durante el tiempo necesario para cumplir las finalidades indicadas o mientras sean necesarios para las funciones de seguridad y moderación.
+
+Cuando los datos dejen de ser necesarios, se eliminarán de acuerdo con los procedimientos establecidos por el responsable.
+
+5. Compartición de información
+
+VNX RAXANARO no vende datos personales.
+
+La información no se comparte con terceros para fines publicitarios.
+
+Discord puede procesar información de acuerdo con sus propias condiciones y su Política de Privacidad.
+
+6. Seguridad
+
+Se aplican medidas técnicas y organizativas destinadas a proteger la información almacenada y evitar accesos no autorizados.
+
+Sin embargo, ningún sistema informático puede garantizar una seguridad absoluta.
+
+7. Derechos de los usuarios
+
+Los usuarios pueden solicitar información sobre el tratamiento de sus datos y ejercer los derechos que les reconoce la normativa aplicable, incluidos:
+
+- Acceso.
+- Rectificación.
+- Supresión.
+- Limitación del tratamiento.
+- Oposición.
+- Portabilidad, cuando corresponda.
+
+Las solicitudes podrán realizarse mediante el canal oficial de soporte.
+
+8. Servicios de terceros
+
+VNX RAXANARO funciona mediante la plataforma Discord.
+
+El uso de Discord también está sujeto a sus propias condiciones y políticas:
+
+https://discord.com/privacy
+
+9. Modificaciones
+
+Esta Política de Privacidad puede actualizarse cuando cambien las funciones del bot, sus sistemas de almacenamiento o las obligaciones legales aplicables.
+
+Las modificaciones se publicarán en esta página.
+
+10. Contacto y responsable
+
+Aplicación: VNX RAXANARO
+
+Responsable del tratamiento: [Nombre o entidad responsable]
+
+Contacto de privacidad: [Correo electrónico de contacto]
+
+Servidor de soporte: https://discord.gg/dGMkvTfAf
+
+Para consultas sobre privacidad, protección de datos o solicitudes relacionadas con la información almacenada, utiliza el canal de contacto indicado.
+
+---
+
+VNX RAXANARO – Seguridad y protección para Discord.
