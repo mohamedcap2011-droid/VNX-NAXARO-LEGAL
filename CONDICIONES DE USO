@@ -47,7 +47,11 @@ El servicio puede experimentar interrupciones por mantenimiento, actualizaciones
 
 VNX RAXANARO puede almacenar información técnica necesaria para proporcionar sus funciones, como identificadores de usuarios y servidores, configuraciones y registros de moderación.
 
-La información se utilizará para el funcionamiento, seguridad y mantenimiento del servicio.
+El bot también puede utilizar la función de Mensajes Directos (MD) para enviar notificaciones, avisos, advertencias y comunicaciones relacionadas con la actividad del servidor o con sus propias funciones.
+
+El envío de mensajes privados estará sujeto a las funciones habilitadas y a los permisos correspondientes de Discord.
+
+La información se utilizará exclusivamente para el funcionamiento, la seguridad y el mantenimiento del servicio.
 
 El tratamiento de datos personales se describe con mayor detalle en la Política de Privacidad de la aplicación.
 
